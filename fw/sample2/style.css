@@ -1,0 +1,36 @@
+@charset "utf-8";
+body {
+     font-family: "gstatic.com";
+}
+body {
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+.w100 {
+  font-weight: 100;
+}
+
+.w300 {
+  font-weight: 300;
+}
+
+.w400 {
+  font-weight: 400;
+}
+
+.w500 {
+  font-weight: 500;
+}
+
+.w700 {
+  font-weight: 700;
+}
+
+.w900 {
+  font-weight: 900;
+}
+h1 {
+  font-family: "New Tegomin", serif;
+  font-weight: 400;
+  font-style: normal;
+}
